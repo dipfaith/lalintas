@@ -77,9 +77,9 @@ int hitungDurasiMerah(float berat) {
 }
 
 void jalankanFase(const char* labelLampu, int modeFase) {
-  lcd.setCursor(0, 0);
+  lcd.setCursor(0, 1);
   lcd.print("                ");
-  lcd.setCursor(0, 0);
+  lcd.setCursor(0, 1);
   lcd.print(labelLampu);
 
   float beratAwal = bacaBeratGram();
@@ -97,16 +97,16 @@ void jalankanFase(const char* labelLampu, int modeFase) {
     float beratSekarang = bacaBeratGram();
 
     // Baris 1: Status lampu & berat (gram)
-    lcd.setCursor(0, 0);
+    lcd.setCursor(0, 1);
     lcd.print("                ");
-    lcd.setCursor(0, 0);
+    lcd.setCursor(0, 1);
     lcd.print(labelLampu);
     lcd.print(" ");
     lcd.print((int)beratSekarang);
     lcd.print("g");
 
     // Baris 2: Sisa waktu (detik)
-    lcd.setCursor(0, 1);
+    lcd.setCursor(0, 0);
     lcd.print("Sisa: ");
     lcd.print(sisa);
     lcd.print(" detik    ");
