@@ -52,7 +52,7 @@ float bacaBeratGram() {
 }
 
 int hitungDurasiHijau(float berat) {
-  if (berat > 10.0 && berat <= 20.0) {
+  if (berat > 300.0 && berat <= 200.0) {
     return map((long)berat, 2501, 5000, 6, 12);
   } else if (berat > 20.0) {
     return 12;
@@ -61,14 +61,14 @@ int hitungDurasiHijau(float berat) {
 }
 
 int hitungDurasiKuning(float berat) {
-  if (berat >= 5.0 && berat <= 2.0) {
+  if (berat >= 200.0 && berat <= 100.0) {
     return map((long)berat, 200, 2500, 2, 6);
   }
   return dasarKuning;
 }
 
 int hitungDurasiMerah(float berat) {
-  if (berat < 1.0) {
+  if (berat < 50.0) {
     // Semakin kecil berat (<100g), semakin lama merah menyala (8 s/d 12 detik)
     long b = constrain((long)berat, 0, 100);
     return map(b, 0, 100, 12, 8);
