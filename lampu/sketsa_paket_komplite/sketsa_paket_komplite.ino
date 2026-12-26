@@ -3,20 +3,20 @@
 #include <LiquidCrystal_I2C.h>
 
 // Sesuaikan pin DOUT dan SCK dengan rangkaian Anda
-const int HX711_dout = 3;
-const int HX711_sck = 2;
+const int HX711_dout = 7;
+const int HX711_sck = 6;
 
 // Pin lampu lalu lintas (sesuaikan dengan pin Arduino Anda)
-const int PIN_MERAH = 8;
-const int PIN_KUNING = 9;
-const int PIN_HIJAU = 10;
+const int PIN_MERAH = 5;
+const int PIN_KUNING = 4;
+const int PIN_HIJAU = 3;
 
 // Alamat I2C LCD 16x2 umumnya 0x27 (atau 0x3F)
 LiquidCrystal_I2C lcd(0x27, 16, 2);
 HX711_ADC LoadCell(HX711_dout, HX711_sck);
 
 float calibrationValue = 420.0;   // Ganti dengan hasil kalibrasi Anda
-float beratSatuBenda = 20.0;      // Berat 1 benda/mobil (gram)
+float beratSatuBenda = 30.0;      // Berat 1 benda/mobil (gram)
 float ambangNol = 2.0;            // Abaikan fluktuasi kecil di bawah ambang ini
 float bebanKalibrasi = 100.0;     // Ganti sesuai berat benda acuan saat kalibrasi (gram)
 float batasBeratLampu = 20.0;     // Ambang batas berat lampu lalu lintas (gram)
