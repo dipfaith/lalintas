@@ -14,8 +14,8 @@ const unsigned long waktuTunda = 5000UL;
 
 HX711_ADC LoadCell(HX711_dout, HX711_sck);
 
-float calibrationValue = 200.0;   // Ganti dengan hasil kalibrasi Anda
-float beratSatuBenda = 219.0;      // Contoh berat 1 benda/mobil (gram)
+float calibrationValue = 400.0;   // Ganti dengan hasil kalibrasi Anda
+float beratSatuBenda = 320.0;      // Contoh berat 1 benda/mobil (gram)
 float ambangNol = 2.0;            // Abaikan fluktuasi kecil di bawah ambang ini
 
 unsigned long tPrint = 0;
