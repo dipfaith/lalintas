@@ -16,7 +16,7 @@ LiquidCrystal_I2C lcd(0x27, 16, 2);
 HX711_ADC LoadCell(HX711_dout, HX711_sck);
 
 float calibrationValue = 420.0;   // Ganti dengan hasil kalibrasi Anda
-float beratSatuBenda = 30.0;      // Berat 1 benda/mobil (gram)
+float beratSatuBenda = 100.0;      // Berat 1 benda/mobil (gram)
 float ambangNol = 2.0;            // Abaikan fluktuasi kecil di bawah ambang ini
 float bebanKalibrasi = 100.0;     // Ganti sesuai berat benda acuan saat kalibrasi (gram)
 float batasBeratLampu = 20.0;     // Ambang batas berat lampu lalu lintas (gram)
