@@ -10,7 +10,7 @@ const int pinKuning = 9;
 const int pinHijau  = 10;
 
 // Waktu tunda dalam milidetik (5000 ms = 5 detik)
-const unsigned long waktuTunda = 5000UL;
+const unsigned long waktuTunda = 10000UL;
 
 HX711_ADC LoadCell(HX711_dout, HX711_sck);
 
