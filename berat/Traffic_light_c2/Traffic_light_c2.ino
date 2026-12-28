@@ -11,7 +11,7 @@ const int pinHijau  = 10;
 
 // Durasi dasar lampu dalam milidetik (Hijau 5s, Kuning 2s, Merah 4s)
 const unsigned long durasiHijau  = 15000UL;
-const unsigned long durasiKuning = 2000UL;
+const unsigned long durasiKuning = 2000UL; 
 const unsigned long durasiMerah  = 4000UL;
 
 HX711_ADC LoadCell(HX711_dout, HX711_sck);
